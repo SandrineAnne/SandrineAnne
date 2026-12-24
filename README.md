@@ -23,10 +23,11 @@ Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'I
 <tr>
 <td colspan="2" valign="top"><a href="https://sandrineanne.github.io/vivre-dans-les-loges/"><img src="images/vivre-territoire.webp" alt="Vivre dans un territoire : de Palaiseau à Tigy, 830 € de loyer en moins par mois ; et la future nuit, un ciel étoilé au-dessus du village"></a><br><b>Vivre dans un territoire</b><br>Un site d'accueil pour les nouveaux habitants : loyer, école, travail du conjoint, et même les étoiles. Les Loges et le Pays Giennois servent d'exemples, en démonstration non officielle.<br><a href="https://sandrineanne.github.io/vivre-dans-les-loges/">Voir les Loges</a> · <a href="https://sandrineanne.github.io/vivre-pays-giennois/">Voir le Pays Giennois</a> · <a href="https://github.com/SandrineAnne/vivre-dans-un-territoire">Le kit pour un autre territoire</a></td>
 </tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://github.com/SandrineAnne/skills-collectivites"><img src="images/fabriquer-outils.webp" alt="Deux affiches : fabriquer ses outils maison, du besoin à la livraison ; les maintenir, avec leur carnet d'entretien"></a><br><b>Fabriquer et maintenir ses outils</b><br>Avec l'IA, un agent crée en quelques heures l'outil qui manque à son service. Il faut ensuite l'entretenir pendant des années. Deux guides pour Claude, un pour chaque temps, utiles aussi au service informatique.<br><a href="https://github.com/SandrineAnne/skills-collectivites">Découvrir la méthode</a></td>
+</tr>
 </table>
 
-### Pour aller plus loin
-- **[Fabriquer et entretenir ses outils](https://github.com/SandrineAnne/skills-collectivites)** : la méthode, pour les agents qui veulent s'y mettre et pour leur service informatique.
-- **[Fraîcheur des outils](https://github.com/SandrineAnne/fraicheur-des-outils)** : ce qui surveille que ces outils restent à jour.
+Un robot vérifie chaque semaine que ces outils sont encore à jour : **[voir leur état](https://sandrineanne.github.io/fraicheur-des-outils/)**.
 
 Une question, une erreur : ouvrir un ticket dans le dépôt de l'outil, sans jamais y joindre de vraies données.
