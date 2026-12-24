@@ -17,10 +17,12 @@ Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'I
 <td valign="top"><a href="https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/"><img src="images/besoins-sociaux.webp" alt="L'analyse des besoins sociaux : une carte de France où chaque point est une commune"></a><br><b>L'analyse des besoins sociaux</b><br>Le diagnostic social de chaque commune, déjà prêt à compléter.<br><a href="https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/">Ouvrir</a> · <a href="https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome">Le code</a></td>
 <td valign="top"><a href="https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/"><img src="images/plf.webp" alt="Le simulateur PLF 2027 : la carte de l'effort par habitant, commune par commune"></a><br><b>Du PLF 2027 au BP 2027</b><br>Ce que le budget 2027 de l'État change pour chaque collectivité.<br><a href="https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/">Ouvrir</a> · <a href="https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027">Le code</a></td>
 </tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://sandrineanne.github.io/vivre-dans-les-loges/"><img src="images/vivre-territoire.webp" alt="Vivre dans un territoire : de Palaiseau à Tigy, 830 € de loyer en moins par mois ; et la future nuit, un ciel étoilé au-dessus du village"></a><br><b>Vivre dans un territoire</b><br>Un site d'accueil pour les nouveaux habitants : loyer, école, travail du conjoint, et même les étoiles. Les Loges et le Pays Giennois servent d'exemples, en démonstration non officielle.<br><a href="https://sandrineanne.github.io/vivre-dans-les-loges/">Voir les Loges</a> · <a href="https://sandrineanne.github.io/vivre-pays-giennois/">Voir le Pays Giennois</a> · <a href="https://github.com/SandrineAnne/vivre-dans-un-territoire">Le kit pour un autre territoire</a></td>
+</tr>
 </table>
 
 ### Pour aller plus loin
-- **[Vivre dans un territoire](https://github.com/SandrineAnne/vivre-dans-un-territoire)** : un portail d'accueil des nouveaux habitants, à partir des données publiques.
 - **[Fabriquer et entretenir ses outils](https://github.com/SandrineAnne/skills-collectivites)** : la méthode, pour les agents qui veulent s'y mettre et pour leur service informatique.
 - **[Fraîcheur des outils](https://github.com/SandrineAnne/fraicheur-des-outils)** : ce qui surveille que ces outils restent à jour.
 
