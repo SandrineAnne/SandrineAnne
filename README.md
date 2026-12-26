@@ -1,4 +1,4 @@
-<a href="https://sandrineanne.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banniere-sombre.webp"><img src="images/banniere-claire.webp" width="100%" alt="Des outils libres pour le service public. Budget, achats, diagnostic social, bases de données : un clic les ouvre dans le navigateur."></picture></a>
+<a href="https://sandrineanne.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banniere-sombre.webp"><img src="images/banniere-claire.webp" width="100%" alt="Des idées d'outils libres pour le service public. Budget, achats, diagnostic social, bases de données : un clic les ouvre dans le navigateur."></picture></a>
 
 Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'IA, pour les communes, les intercommunalités et les départements.
 
