@@ -1,4 +1,4 @@
-<a href="https://sandrineanne.github.io/"><img src="images/j-arrive.svg" width="100%" alt="Quelqu'un a dit « il faudrait » ? J'arrive ! Un triporteur chargé d'outils file de mairie en mairie, et son fil coud la route derrière lui. « Le toit fuit ! » devient « Ouf ! »"></a>
+<a href="https://sandrineanne.github.io/"><picture><source media="(max-width: 600px)" srcset="images/j-arrive-tel.svg"><img src="images/j-arrive.svg" width="100%" alt="Quelqu'un a dit « il faudrait » ? J'arrive ! Un triporteur chargé d'outils file de mairie en mairie, et son fil coud la route derrière lui. « Le toit fuit ! » devient « Ouf ! »"></picture></a>
 
 **Sandrine. Fonctionnaire depuis 30 ans, pas informaticienne, et incapable d'attendre lundi.** Une commune a un besoin ? Avec l'IA, je lui fabrique un outil. Libre, gratuit, à partager.
 
@@ -8,7 +8,7 @@
 
 ### Pour toutes les questions de la journée
 
-<a href="https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/"><img src="images/carte-assistant.webp" width="100%" alt="Toutes ces questions, un seul assistant : la convocation du conseil, un arrêté pour le marché de Noël, un chien qui aboie, un article pour le bulletin, des panneaux solaires, le cimetière. L'assistant de mairie, pour les secrétaires générales et les DGS : une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe."></a>
+<a href="https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/"><picture><source media="(max-width: 600px)" srcset="images/carte-assistant-tel.webp"><img src="images/carte-assistant.webp" width="100%" alt="Toutes ces questions, un seul assistant : la convocation du conseil, un arrêté pour le marché de Noël, un chien qui aboie, un article pour le bulletin, des panneaux solaires, le cimetière. L'assistant de mairie, pour les secrétaires générales et les DGS : une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe."></picture></a>
 
 **[Trouver sa commune](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/)** · [Voir le film, 3 min](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Équiper tout un territoire](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies/blob/main/POUR_UN_TERRITOIRE.md)
 
@@ -34,27 +34,27 @@
 <details>
 <summary><b>Films, téléchargements, code : la liste complète, et où en est chaque outil</b></summary>
 
-| L'outil | Avec ou sans IA | Où il en est | |
-|---|---|---|---|
-| **L'assistant de mairie** | 💬 Avec une IA, Mistral Vibe | 🟢 Utilisable · il se trompe parfois, on relit | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Code](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies) |
-| **Achat juste** | 💻 100 % local, sans IA · 💬 IA en renfort | 🟢 Utilisable · à faire relire avant envoi | [Ouvrir](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [Film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) · [Télécharger](https://sandrineanne.github.io/#telecharger-achat-juste) · [Code](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles) |
-| **Cycle budgétaire** | 💻 100 % local, sans IA | 🟢 Utilisable · le logiciel financier garde le dernier mot | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Film](https://sandrineanne.github.io/films/budget.html) · [Télécharger](https://sandrineanne.github.io/#telecharger-cycle-budgetaire) · [Code](https://github.com/SandrineAnne/cycle-budgetaire) |
-| **Planning 1607** | 💻 100 % local, sans IA | 🔵 Prototype · cherche première équipe, bouée fournie | [Ouvrir](https://sandrineanne.github.io/gerer-des-plannings-annualises/) · [Télécharger](https://sandrineanne.github.io/#telecharger-planning-1607) · [Code](https://github.com/SandrineAnne/gerer-des-plannings-annualises) |
-| **RH en commune** | 💻 100 % local, sans IA · 👥 un atelier dans Grist | 🔵 Prototype d'essai · données du Loiret, non officiel | [Ouvrir](https://sandrineanne.github.io/rh-en-commune/) · [Le centre de gestion](https://sandrineanne.github.io/rh-en-commune/centre/) · [Film](https://sandrineanne.github.io/rh-en-commune/decouvrir/) · [Code](https://github.com/SandrineAnne/rh-en-commune) |
-| **Les clés de la salle** | 💻 100 % local, sans IA · 👥 ou dans Grist | 🔵 Prototype à essayer | [Ouvrir](https://sandrineanne.github.io/les-cles-de-la-salle/) · [Télécharger](https://sandrineanne.github.io/#telecharger-cles-de-la-salle) · [Code](https://github.com/SandrineAnne/les-cles-de-la-salle) |
-| **L'analyse des besoins sociaux** | 💻 100 % local, sans IA | 🟢 Utilisable · cherche premier CCAS volontaire, café non fourni | [Ouvrir](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/) · [Film](https://sandrineanne.github.io/films/besoins.html) · [Télécharger](https://sandrineanne.github.io/#telecharger-besoins-sociaux) · [Code](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome) |
-| **Du PLF 2027 au BP 2027** | 💻 100 % local, sans IA | 🟢 Utilisable · des estimations, pas une boule de cristal | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/) · [Télécharger](https://sandrineanne.github.io/#telecharger-plf-2027) · [Code](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027) |
-| **Onze bases Grist** | 👥 IA pour construire, sans IA ensuite | 🟢 Utilisable · les droits d'accès d'abord, les invités ensuite | [Essayer](https://sandrineanne.github.io/Construire-base-Grist-avec-un-LLM/) · [Film](https://sandrineanne.github.io/films/grist.html) · [Code et méthode](https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM) |
-| **La Boussole de territoire** | 👥 En ligne ou dans Grist, sans IA | 🔵 Démonstration · pas encore le nord | [Ouvrir](https://sandrineanne.github.io/boussole-de-territoire/) · [Télécharger](https://sandrineanne.github.io/boussole-de-territoire/bases/haute-morvine.grist) · [Code](https://github.com/SandrineAnne/boussole-de-territoire) |
-| **Vivre dans un territoire** | 🌐 Un site public, sans IA pour le visiteur | 🔵 Kit à adapter · démonstrations non officielles | [Les Loges](https://sandrineanne.github.io/vivre-dans-les-loges/) · [Le Pays Giennois](https://sandrineanne.github.io/vivre-pays-giennois/) · [Le kit](https://github.com/SandrineAnne/vivre-dans-un-territoire) |
-| **Fabriquer et maintenir ses outils** | 🛠️ Avec une IA, pour construire et entretenir | 🟢 Utilisable · la méthode sert chaque jour dans un département | [La méthode](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils) · [Télécharger](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases) |
+| L'outil, et où il en est | Y aller |
+|---|---|
+| **L'assistant de mairie**<br>🟢 Utilisable · il se trompe parfois, on relit<br>💬 Avec une IA, Mistral Vibe | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Code](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies) |
+| **Achat juste**<br>🟢 Utilisable · à faire relire avant envoi<br>💻 100 % local, sans IA · 💬 IA en renfort | [Ouvrir](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [Film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) · [Télécharger](https://sandrineanne.github.io/#telecharger-achat-juste) · [Code](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles) |
+| **Cycle budgétaire**<br>🟢 Utilisable · le logiciel financier garde le dernier mot<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Film](https://sandrineanne.github.io/films/budget.html) · [Télécharger](https://sandrineanne.github.io/#telecharger-cycle-budgetaire) · [Code](https://github.com/SandrineAnne/cycle-budgetaire) |
+| **Planning 1607**<br>🔵 Prototype · cherche première équipe, bouée fournie<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/gerer-des-plannings-annualises/) · [Télécharger](https://sandrineanne.github.io/#telecharger-planning-1607) · [Code](https://github.com/SandrineAnne/gerer-des-plannings-annualises) |
+| **RH en commune**<br>🔵 Prototype d'essai · données du Loiret, non officiel<br>💻 100 % local, sans IA · 👥 un atelier dans Grist | [Ouvrir](https://sandrineanne.github.io/rh-en-commune/) · [Le centre de gestion](https://sandrineanne.github.io/rh-en-commune/centre/) · [Film](https://sandrineanne.github.io/rh-en-commune/decouvrir/) · [Code](https://github.com/SandrineAnne/rh-en-commune) |
+| **Les clés de la salle**<br>🔵 Prototype à essayer<br>💻 100 % local, sans IA · 👥 ou dans Grist | [Ouvrir](https://sandrineanne.github.io/les-cles-de-la-salle/) · [Télécharger](https://sandrineanne.github.io/#telecharger-cles-de-la-salle) · [Code](https://github.com/SandrineAnne/les-cles-de-la-salle) |
+| **L'analyse des besoins sociaux**<br>🟢 Utilisable · cherche premier CCAS volontaire, café non fourni<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/) · [Film](https://sandrineanne.github.io/films/besoins.html) · [Télécharger](https://sandrineanne.github.io/#telecharger-besoins-sociaux) · [Code](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome) |
+| **Du PLF 2027 au BP 2027**<br>🟢 Utilisable · des estimations, pas une boule de cristal<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/) · [Télécharger](https://sandrineanne.github.io/#telecharger-plf-2027) · [Code](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027) |
+| **Onze bases Grist**<br>🟢 Utilisable · les droits d'accès d'abord, les invités ensuite<br>👥 IA pour construire, sans IA ensuite | [Essayer](https://sandrineanne.github.io/Construire-base-Grist-avec-un-LLM/) · [Film](https://sandrineanne.github.io/films/grist.html) · [Code et méthode](https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM) |
+| **La Boussole de territoire**<br>🔵 Démonstration · pas encore le nord<br>👥 En ligne ou dans Grist, sans IA | [Ouvrir](https://sandrineanne.github.io/boussole-de-territoire/) · [Télécharger](https://sandrineanne.github.io/boussole-de-territoire/bases/haute-morvine.grist) · [Code](https://github.com/SandrineAnne/boussole-de-territoire) |
+| **Vivre dans un territoire**<br>🔵 Kit à adapter · démonstrations non officielles<br>🌐 Un site public, sans IA pour le visiteur | [Les Loges](https://sandrineanne.github.io/vivre-dans-les-loges/) · [Le Pays Giennois](https://sandrineanne.github.io/vivre-pays-giennois/) · [Le kit](https://github.com/SandrineAnne/vivre-dans-un-territoire) |
+| **Fabriquer et maintenir ses outils**<br>🟢 Utilisable · la méthode sert chaque jour dans un département<br>🛠️ Avec une IA, pour construire et entretenir | [La méthode](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils) · [Télécharger](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases) |
 
 **Utilisable** veut dire que l'outil fonctionne et que ses limites sont écrites, pas qu'un juriste, un comptable public ou l'État l'a validé. Un robot vérifie chaque jour qu'ils sont encore à jour : [voir leur état](https://sandrineanne.github.io/fraicheur-des-outils/).
 </details>
 
 ### L'IA, c'est l'échafaudage. L'outil, c'est la maison commune.
 
-<img src="images/echafaudage.webp" width="100%" alt="Trois dessins d'une même mairie. 1. Le besoin : un agent connaît son métier, il dit ce qui manque ; la mairie est en pointillé. 2. L'échafaudage : l'IA aide à construire, avec des données publiques ou inventées. 3. La maison commune : on démonte, et l'agent y apporte les données de la commune, à l'abri ; l'échafaudage est rangé à côté, prêt à resservir.">
+<picture><source media="(max-width: 600px)" srcset="images/echafaudage-tel.webp"><img src="images/echafaudage.webp" width="100%" alt="Trois dessins d'une même mairie. 1. Le besoin : un agent connaît son métier, il dit ce qui manque ; la mairie est en pointillé. 2. L'échafaudage : l'IA aide à construire, avec des données publiques ou inventées. 3. La maison commune : on démonte, et l'agent y apporte les données de la commune, à l'abri ; l'échafaudage est rangé à côté, prêt à resservir."></picture>
 
 💻 **100 % local, sans IA** : les données de la commune restent sur l'ordinateur.<br>
 👥 **IA + Grist** : l'IA construit la base, les données de la commune y entrent ensuite, sans qu'elle les voie.<br>
@@ -62,11 +62,9 @@
 
 ### Servez-vous, c'est fait pour
 
-| | Pour qui | Comment |
-|---|---|---|
-| **Utiliser** | Tout le monde | [Un clic](https://sandrineanne.github.io/), sans compte |
-| **Installer** | Un agent, une DSI | Un fichier sur un poste, ou **tous les outils sur son serveur, avec une commande** |
-| **Reproduire** | Une OPSN, une intercommunalité, un département | À son nom, avec son logo et ses communes |
+🖱️ **Utiliser** : [un clic](https://sandrineanne.github.io/), sans compte. Pour tout le monde.<br>
+💾 **Installer** : un fichier sur un poste ou, pour une DSI, **tous les outils sur son serveur, avec une commande**.<br>
+🪡 **Reproduire** : à son nom, avec son logo et ses communes. Pour une OPSN, une intercommunalité, un département.
 
 **[Le mode d'emploi, outil par outil →](https://sandrineanne.github.io/reprendre/)**
 

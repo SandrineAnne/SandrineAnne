@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""La bannière du profil : images/j-arrive.svg. Un triporteur file de mairie en mairie, et son fil coud la route.
+"""La bannière du profil : images/j-arrive.svg, et images/j-arrive-tel.svg pour les petits écrans. Un triporteur file de mairie en mairie, et son fil coud la route.
 Tout est dans le fichier : textes en tracés, animation en CSS, jouée une fois. Sans animation (réglage du visiteur), l'image d'arrivée s'affiche.
 La rue vient de la page des outils : python3 banniere.py ../../SandrineAnne.github.io"""
 import io, math, pathlib, re, sys
@@ -86,8 +86,9 @@ def bulle(x, y, t, fond, encre, cls, taille=31, pointe=0):
     return f'<g class="{cls}"><path d="M{x - w:.0f} {y - 40}a14 14 0 0 1 14-14h{2 * w - 28:.0f}a14 14 0 0 1 14 14v30a14 14 0 0 1-14 14H{x + pointe + 14:.0f}l-14 18-8-18H{x - w + 14:.0f}a14 14 0 0 1-14-14z" fill="{fond}"/><path d="{d}" fill="{encre}"/></g>'
 
 
-def fabriquer():
-    sol = 418
+def fabriquer(tel=False):
+    L, H, sol, arr = (620, 590, 508, 420) if tel else (1280, 500, 418, ARRIVEE)
+    soleil, tb = (440, 26) if tel else (1060, 31)
     V = village('jour'); V = re.sub(r'^<svg[^>]*>|</svg>$', '', V)
     V = re.sub(r'<path class="(sol|trottoir)"[^>]*/>', '', V)
     V = re.sub(r'<text class="mot"([^>]*)>([^<]*)</text>', lambda m: (lambda a: f'<path fill="{ENCRE}" d="{trace(m[2], F, 10, float(a["x"]), float(a["y"]), "middle", .6)[0]}"/>')(dict(re.findall(r'(\w[\w-]*)="([^"]*)"', m[1]))), V)
@@ -97,10 +98,11 @@ def fabriquer():
         bons = [q.strip() for q in sel.split('*/')[-1].split(',') if 'nuitee' not in q and 'objet' not in q and set(re.findall(r'\.([\w-]+)', q)) <= classes | {'village'}]
         if bons and 'font:' not in corps: regles.append(','.join(bons) + '{' + corps.strip() + '}')
 
-    demande, _ = trace('Quelqu’un a dit « il faudrait » ?', F, 36, 62, 62)
-    titre, _ = trace('J’arrive !', B, 158, 0, 0, serre=-3)
+    demande, _ = trace('Quelqu’un a dit « il faudrait » ?', F, *((37, 30, 58) if tel else (36, 62, 62)))
+    titre, _ = trace('J’arrive !', B, 170 if tel else 158, 0, 0, serre=-3)
     BULLES = [(724, 126, 'Le toit fuit !', 'Ouf !', .30), (900, 70, 'Et le budget ?', 'Il tient !', .42), (1108, 132, 'La salle, libre ?', 'Merci !', .54)]
-    qs = ''.join(bulle(x, y, q, '#fff', ENCRE, f'q q{i}') + bulle(x, y, r, VERT, '#fff', f'r r{i}') for i, (x, y, q, r, _) in enumerate(BULLES))
+    if tel: BULLES = [(116, 286, 'Le toit fuit !', 'Ouf !', .34), (220, 356, 'Et le budget ?', 'Il tient !', .44), (498, 290, 'La salle, libre ?', 'Merci !', .56)]
+    qs = ''.join(bulle(x, y, q, '#fff', ENCRE, f'q q{i}', tb) + bulle(x, y, r, VERT, '#fff', f'r r{i}', 31) for i, (x, y, q, r, _) in enumerate(BULLES))
     conf = ''.join(f'<g class="conf c{i}" transform="translate({x} {y + 46})">' + ''.join(f'<path d="M-5-4h10v8H-5z" fill="{[CORAIL, "#fff", CIEL, VERT, "#ff9d3c"][k % 5]}" style="--dx:{(k - 4) * 21}px;--dy:{-34 - (k * 37 % 50)}px;--r:{k * 70}deg"/>' for k in range(9)) + '</g>' for i, (x, y, *_) in enumerate(BULLES))
     anim = ''.join(f'.q{i}{{animation:poser {DUREE}s both;--a:{.05 + i * .06:.2f}}}' for i in range(3))
 
@@ -116,7 +118,7 @@ def fabriquer():
     .q{{opacity:0}}.q,.r{{transform-box:fill-box;transform-origin:50% 100%}}.conf path{{opacity:0}}.trait{{opacity:0}}
     .tourne,.roule{{transform-origin:0 0}}
     {tour('cu1', 0, 0)}{tour('ti1', 1, 0)}{tour('cu2', 0, math.pi)}{tour('ti2', 1, math.pi)}
-    @keyframes route{{0%,8%{{transform:translateX(-300px);animation-timing-function:cubic-bezier(.25,.2,.5,1)}}72%{{transform:translateX({ARRIVEE + 46}px);animation-timing-function:ease-in-out}}84%{{transform:translateX({ARRIVEE - 8}px)}}92%,100%{{transform:translateX({ARRIVEE}px)}}}}
+    @keyframes route{{0%,8%{{transform:translateX(-300px);animation-timing-function:cubic-bezier(.25,.2,.5,1)}}72%{{transform:translateX({arr + 46}px);animation-timing-function:ease-in-out}}84%{{transform:translateX({arr - 8}px)}}92%,100%{{transform:translateX({arr}px)}}}}
     @keyframes freine{{0%,60%{{transform:rotate(0)}}70%{{transform:rotate(9deg)}}80%{{transform:rotate(-3deg)}}88%,100%{{transform:rotate(0)}}}}
     @keyframes saute{{0%,64%{{transform:translateY(0)}}72%{{transform:translateY(-30px) rotate(5deg)}}82%{{transform:translateY(5px)}}88%,100%{{transform:translateY(0)}}}}
     @keyframes tourne{{to{{transform:rotate(360deg)}}}}
@@ -124,7 +126,7 @@ def fabriquer():
     @keyframes conf{{0%{{opacity:0;transform:none}}6%{{opacity:1}}100%{{opacity:0;transform:translate(var(--dx),calc(var(--dy) + 60px)) rotate(var(--r))}}}}
     @keyframes elan{{0%{{transform:rotate(-4deg) scale(.7);opacity:0}}12%{{transform:rotate(-7deg) scale(1.06);opacity:1}}20%,100%{{transform:rotate(-4deg);opacity:1}}}}
     @keyframes trait{{0%,10%{{opacity:0}}18%,58%{{opacity:.8}}68%,100%{{opacity:0}}}}
-    .velo{{transform:translateX({ARRIVEE}px)}}.titre{{transform:rotate(-4deg);transform-origin:320px 150px}}
+    .velo{{transform:translateX({arr}px)}}.titre{{transform:rotate(-4deg);transform-origin:{'300px 170px' if tel else '320px 150px'}}}
     @media (prefers-reduced-motion:no-preference){{
     .velo{{animation:route {DUREE}s both}}.assiette{{animation:freine {DUREE}s both;transform-origin:82px 0}}.saute{{animation:saute {DUREE}s both;transform-origin:80px -90px}}.titre{{animation:elan {DUREE}s both}}
     .tourne{{animation:tourne .42s 7 linear}}{''.join(f'.{c}{{animation:{c} .5s 6 linear}}' for c in ('cu1', 'ti1', 'cu2', 'ti2'))}
@@ -132,20 +134,20 @@ def fabriquer():
     {''.join(fenetre(i, 0, t) for i, (*_, t) in enumerate(BULLES))}
     }}'''
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" role="img" aria-label="Quelqu’un a dit « il faudrait » ? J’arrive ! Un triporteur chargé d’outils file de mairie en mairie, et son fil coud la route derrière lui.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {L} {H}" role="img" aria-label="Quelqu’un a dit « il faudrait » ? J’arrive ! Un triporteur chargé d’outils file de mairie en mairie, et son fil coud la route derrière lui.">
     <style>{style}</style>
-    <clipPath id="bord"><rect width="1280" height="500" rx="26"/></clipPath>
-    <g clip-path="url(#bord)"><rect width="1280" height="500" fill="{JAUNE}"/>
-    <g fill="#ffcb3d"><circle cx="1060" cy="250" r="210"/></g><circle cx="1060" cy="250" r="150" fill="#ff9d3c"/>
-    <g class="village" transform="translate(0 {sol - 372 * .8:.1f}) scale(.8)">{V}</g>
+    <clipPath id="bord"><rect width="{L}" height="{H}" rx="26"/></clipPath>
+    <g clip-path="url(#bord)"><rect width="{L}" height="{H}" fill="{JAUNE}"/>
+    <g fill="#ffcb3d"><circle cx="{soleil}" cy="{sol - 168}" r="210"/></g><circle cx="{soleil}" cy="{sol - 168}" r="150" fill="#ff9d3c"/>
+    <g class="village" transform="translate({-430 if tel else 0} {sol - 372 * .8:.1f}) scale(.8)">{V}</g>
     <rect y="{sol}" width="1280" height="90" fill="{ENCRE}"/><rect y="{sol}" width="1280" height="7" fill="#fff3d6"/>
     <path d="M-10 {sol + 50}H1300" stroke="{CORAIL}" stroke-width="7" stroke-linecap="round" stroke-dasharray="30 21"/>
-    <path d="{demande}" fill="{ENCRE}"/><g class="titre"><path transform="translate(54 196)" d="{titre}" fill="{ENCRE}"/></g>
+    <path d="{demande}" fill="{ENCRE}"/><g class="titre"><path transform="translate({"22 208" if tel else "54 196"})" d="{titre}" fill="{ENCRE}"/></g>
     {qs}{conf}
     <g class="velo"><rect x="-180" y="{sol + 42}" width="1700" height="16" fill="{ENCRE}"/><g transform="translate(0 {sol + 9}) scale(1.08)"><g class="trait" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M-190-150h-70M-176-104h-110M-196-58h-60"/></g><g class="assiette">{triporteur()}</g></g></g>
     </g></svg>'''
-    sortie = ICI.parent / 'images/j-arrive.svg'; sortie.write_text(svg, 'utf-8'); print(sortie.name, len(svg.encode()) // 1024, 'Ko')
+    sortie = ICI.parent / f'images/j-arrive{"-tel" if tel else ""}.svg'; sortie.write_text(svg, 'utf-8'); print(sortie.name, len(svg.encode()) // 1024, 'Ko')
 
 
 if __name__ == '__main__':
-    fabriquer()
+    fabriquer(); fabriquer(tel=True)

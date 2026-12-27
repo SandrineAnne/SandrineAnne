@@ -60,13 +60,27 @@ def assistant():
 <div class="r">{E("« Au plus tard le dimanche 10. En pratique, envoyez-la le vendredi 8. »")}<small>{E("Conseil le jeudi 14 : trois jours francs, article L. 2121-11 du CGCT")}</small></div></div></div>'''
 
 
+def assistant_tel():
+    """La même carte pour un téléphone : moins de questions, tout en plus gros. GitHub la réduit d'un quart."""
+    Q = [('La convocation, je l’envoie quand ?', 0, -1.5), ('Un arrêté pour le marché de Noël ?', 14, 1), ('Un chien aboie toute la nuit…', 0, -1), ('Plus de place au cimetière.', 44, 1.5)]
+    return f'''<style>{BASE}
+#v{{position:relative;width:412px;border-radius:20px;overflow:hidden;background:#1d7a63;color:#fff;padding:26px 20px 104px}}
+h1{{font:800 38px/1.05 Bricolage;letter-spacing:-.015em}} .qs{{margin-top:20px}}
+.q{{width:max-content;max-width:100%;background:#fff;color:#1b1e55;font-weight:650;font-size:20px;line-height:1.25;padding:10px 15px 12px;border-radius:16px 16px 16px 3px;box-shadow:0 8px 16px -8px rgb(0 0 0/.45);margin-top:9px;white-space:nowrap}}
+p{{margin-top:22px;font-size:20.500px;line-height:1.36;font-weight:500}} .r{{margin-top:20px;background:#ffd95a;color:#1b1e55;padding:15px 17px 16px;border-radius:16px 16px 3px 16px;font-size:21px;line-height:1.3;font-weight:700;text-wrap:balance}} .r small{{display:block;margin-top:7px;font-size:18px;font-weight:600}}
+.village{{position:absolute;left:-190px;bottom:0;width:760px;height:88px}} .village .sol,.village .trottoir{{fill:#ffd95a}} .loin{{display:none}} .c1{{fill:#2d8d74!important}}.c2{{fill:#3a9c82!important}}
+</style><div id="v">{village("jour")}<h1>Toutes ces questions, un seul assistant.</h1><div class="qs">{"".join(f'<div class="q" style="margin-left:{x}px;transform:rotate({a}deg)">{E(t)}</div>' for t, x, a in Q)}</div>
+<p>Pour les secrétaires générales et les DGS. Une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe.</p>
+<div class="r">{E("« Au plus tard le dimanche 10. En pratique, envoyez-la le vendredi\u00a08. »").replace("envoyez-la", "<span style=white-space:nowrap>envoyez-la</span>")}<small>{E("Conseil le jeudi 14 : trois jours francs, article L. 2121-11 du CGCT")}</small></div></div>'''
+
+
 async def main():
     O = json.loads((ICI / 'cartes.json').read_text('utf-8'))
-    pages = [(f'carte-{o["id"]}', carte(o, i), 2.4) for i, o in enumerate(O)] + [('carte-assistant', assistant(), 2)]
+    pages = [(f'carte-{o["id"]}', carte(o, i), 2.4) for i, o in enumerate(O)] + [('carte-assistant', assistant(), 2), ('carte-assistant-tel', assistant_tel(), 2.4)]
     async with async_playwright() as p:
         b = await p.chromium.launch(**({'executable_path': os.environ['CHROME']} if os.environ.get('CHROME') else {}))
         for nom, h, e in pages:
-            c = await b.new_context(viewport={'width': 900, 'height': 600}, device_scale_factor=e); g = await c.new_page(); f = ICI / f'.{nom}.html'; f.write_text('<!doctype html><meta charset=utf-8>' + h, 'utf-8')
+            c = await b.new_context(viewport={'width': 900, 'height': 1000}, device_scale_factor=e); g = await c.new_page(); f = ICI / f'.{nom}.html'; f.write_text('<!doctype html><meta charset=utf-8>' + h, 'utf-8')
             await g.goto(f.as_uri()); await g.evaluate('document.fonts.ready'); await g.wait_for_timeout(120); im = await g.locator('#v').screenshot(omit_background=True); f.unlink(); await c.close()
             Image.open(io.BytesIO(im)).save(SORTIE / f'{nom}.webp', quality=86, method=6); print(nom, (SORTIE / f'{nom}.webp').stat().st_size // 1024, 'Ko')
         await b.close()

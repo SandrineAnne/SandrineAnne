@@ -1,4 +1,4 @@
-'''Le dessin « L'IA, c'est l'échafaudage » : images/echafaudage.webp. python3 echafaudage.py (variable CHROME si besoin).'''
+'''Le dessin « L'IA, c'est l'échafaudage » : images/echafaudage.webp, et echafaudage-tel.webp pour les petits écrans. python3 echafaudage.py (variable CHROME si besoin).'''
 import asyncio, os, pathlib
 from PIL import Image
 from playwright.async_api import async_playwright
@@ -72,7 +72,7 @@ def agent(x,c,sac='#0b6277',bras='bas'):
     <path d="M{x-21} {g-32} V{g-62} q0 -18 21 -18 t21 18 V{g-32}z" fill="{sac}"/>{b}
     <path d="M{x-15} {g-68} q-10 16 -6 34" stroke="{sac}" stroke-width="11" stroke-linecap="round" fill="none"/>
     <circle cx="{x}" cy="{g-98}" r="16" fill="{c["peau"]}"/><path d="M{x-17} {g-96} q-3 -24 17 -24 q20 0 17 22 q-10 -2 -15 -11 q-6 10 -19 13z" fill="{c["cheveu"]}"/></g>'''
-def page(n):
+def page(n,tel=False):
     c=T[n]; X=(330,850,1380); s=[]
     s.append(f'<rect x="0" y="{G}" width="{W}" height="5" fill="{c["sol"]}"/>')
     s.append(mairie(X[0]+40,c,'plan')); s.append(agent(92,c,'#0b6277','haut'))
@@ -90,6 +90,14 @@ def page(n):
     blocs=[('Le besoin','Un agent connaît son métier : il dit ce qui manque.'),
            ('L’échafaudage','L’IA aide à construire, avec des données publiques ou inventées.'),
            ('La maison commune','On démonte. Les données de la commune y entrent, à l’abri.')]
+    if tel:   # le même dessin, une étape par ligne, le texte à côté
+        vues=((2,98,572,384),(612,98,470,384),(1118,46,556,436))
+        lignes=''.join(f'<div class="l"><svg viewBox="{x} {y} {w} {hh}" xmlns="http://www.w3.org/2000/svg">{"".join(s)}</svg><div><b>{i+1}. {t}</b><p>{d}</p></div></div>' for i,((x,y,w,hh),(t,d)) in enumerate(zip(vues,blocs)))
+        return f'''<!doctype html><meta charset=utf8><style>
+@font-face{{font-family:"Bricolage";src:url(polices/bricolage-800.woff2)}}@font-face{{font-family:Figtree;src:url(polices/figtree.woff2);font-weight:300 900}}
+*{{margin:0;box-sizing:border-box}}body{{background:transparent;width:412px}} #v{{width:412px;background:{c["bg"]};border-radius:20px;overflow:hidden;padding:20px 14px 22px 12px}}
+.l{{display:grid;grid-template-columns:168px 1fr;gap:14px;align-items:center;font-family:Figtree;color:{c["txt"]}}} .l+.l{{margin-top:22px}} .l svg{{display:block;width:100%}}
+b{{display:block;font-family:Bricolage;font-weight:400;font-size:23px;line-height:1.12;letter-spacing:-.01em;color:{c["accent"]}}} p{{margin-top:5px;font-size:19px;line-height:1.28;font-weight:500;text-wrap:pretty}}</style><div id=v>{lignes}</div>'''
     h=''.join(f'<div class="b" style="left:{x}px"><b>{i+1}. {t}</b><p>{d}</p></div>' for i,(x,(t,d)) in enumerate(zip((72,622,1156),blocs)))
     return f'''<!doctype html><meta charset=utf8><style>
 @font-face{{font-family:"Bricolage";src:url(polices/bricolage-800.woff2)}}@font-face{{font-family:Figtree;src:url(polices/figtree.woff2);font-weight:300 900}}
@@ -101,8 +109,11 @@ svg{{position:absolute;inset:0}} .b{{position:absolute;top:506px;width:464px;fon
 <div id=v><svg width="{W}" height="700" viewBox="0 0 {W} 700" xmlns="http://www.w3.org/2000/svg">{''.join(s)}</svg>{h}</div>'''
 async def main():
     async with async_playwright() as p:
-        b=await p.chromium.launch(**({'executable_path':os.environ['CHROME']} if os.environ.get('CHROME') else {})); pg=await b.new_page(viewport=dict(width=W,height=720))
-        f=ICI/'.echafaudage.html'; f.write_text(page('claire'),'utf-8'); await pg.goto(f.as_uri()); await pg.evaluate('document.fonts.ready')
-        await pg.locator('#v').screenshot(path=ICI/'.e.png',omit_background=True); await b.close(); f.unlink()
-    Image.open(ICI/'.e.png').save(ICI.parent/'images/echafaudage.webp',quality=90,method=6); (ICI/'.e.png').unlink()
+        b=await p.chromium.launch(**({'executable_path':os.environ['CHROME']} if os.environ.get('CHROME') else {}))
+        for tel,nom in ((False,'echafaudage'),(True,'echafaudage-tel')):
+            pg=await b.new_page(viewport=dict(width=W,height=720),device_scale_factor=2.4 if tel else 1)
+            f=ICI/'.echafaudage.html'; f.write_text(page('claire',tel),'utf-8'); await pg.goto(f.as_uri()); await pg.evaluate('document.fonts.ready')
+            await pg.locator('#v').screenshot(path=ICI/'.e.png',omit_background=True); await pg.close(); f.unlink()
+            Image.open(ICI/'.e.png').save(ICI.parent/f'images/{nom}.webp',quality=90,method=6); (ICI/'.e.png').unlink()
+        await b.close()
 asyncio.run(main())
