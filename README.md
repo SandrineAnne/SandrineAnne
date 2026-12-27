@@ -76,6 +76,6 @@
 **L'outil prépare. L'agent vérifie. L'élu décide.**
 
 ### Un besoin, un défaut, une idée ?
-[Dites-le ici](https://github.com/SandrineAnne/SandrineAnne.github.io/issues), j'ai sans doute déjà commencé. Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis à attendre. Et jamais de vraies données dans un message, s'il vous plaît.
+[Dites-le ici](https://github.com/SandrineAnne/SandrineAnne.github.io/issues) (compte GitHub gratuit nécessaire), j'ai sans doute déjà commencé. Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis à attendre. Et jamais de vraies données dans un message, s'il vous plaît.
 
 <sub>La rue dessinée montre sept vraies mairies du Loiret, sans lien avec les outils : [lesquelles, auteurs des photos et licences](https://github.com/SandrineAnne/SandrineAnne.github.io/blob/main/images/MAIRIES.md). Les images se refont avec les programmes du dossier [`visuels`](visuels).</sub>
