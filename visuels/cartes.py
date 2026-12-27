@@ -46,17 +46,23 @@ svg{{position:absolute;inset:0}} .bas{{position:absolute;left:0;right:0;bottom:0
 </style><div id="v"><svg width="412" height="330" viewBox="0 0 412 330"><circle cx="318" cy="150" r="86" fill="#ffd95a"/><path d="M0 214c90-36 190-20 412-34v90H0z" fill="#93c6a6"/><path d="M-10 257H64" stroke="#e8503a" stroke-width="6" stroke-linecap="round" stroke-dasharray="20 14"/><g transform="translate(214 257) scale(.93)">{triporteur()}</g></svg><h1>{E(o["phrase"])}</h1><div class="bas"><b>{E(o["nom"])}</b><span>{E(o["sait"])}</span></div></div>'''
 
 
+# L'affiche de l'IA choisie. Le drapeau est dessiné : une image, pas un emoji.
+VEDETTE = '<div class="v"><i></i><span><small>★ Guest star</small><b>Mistral Vibe</b><em>l’IA française</em></span></div>'
+CSS_VEDETTE = '.v{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#1b1e55;border-radius:12px;transform:rotate(-1.5deg);box-shadow:0 10px 20px -10px rgb(0 0 0/.55);line-height:1.15}.v i{flex:none;border-radius:5px;background:linear-gradient(90deg,#000091 33.33%,#fff 33.33% 66.66%,#e1000f 66.66%);box-shadow:0 0 0 1px rgb(27 30 85/.25)}.v small{display:block;font-weight:800;color:#b8371f}.v b{display:block;font-family:Bricolage;font-weight:800;letter-spacing:-.01em;white-space:nowrap}.v em{display:block;font-style:normal;font-weight:600}'
+
+
 def assistant():
     """L'assistant de mairie à part : il ne fait pas une chose, il répond à toutes."""
-    Q = [('La convocation du conseil, je l’envoie quand ?', 30, 34, -2), ('Un arrêté pour le marché de Noël ?', 74, 92, 1.5), ('Un chien aboie toute la nuit…', 22, 150, -1), ('Un article pour le bulletin ?', 96, 206, 1.5), ('Des panneaux solaires près de l’église ?', 26, 262, -1.5), ('On manque de place au cimetière.', 82, 320, 1)]
+    Q = [('La convocation du conseil, je l’envoie quand ?', 30, 44, -2), ('Un arrêté pour le marché de Noël ?', 74, 114, 1.5), ('Un chien aboie toute la nuit…', 22, 184, -1), ('Un article pour le bulletin ?', 96, 252, 1.5), ('Des panneaux solaires près de l’église ?', 26, 320, -1.5), ('On manque de place au cimetière.', 82, 390, 1)]
     return f'''<style>{BASE}
-#v{{position:relative;width:846px;height:470px;border-radius:26px;overflow:hidden;background:#1d7a63;color:#fff}}
+{CSS_VEDETTE}.v{{margin-top:18px;padding:9px 20px 10px 11px}}.v i{{width:72px;height:48px}}.v small{{font-size:13.500px}}.v b{{font-size:25px}}.v em{{font-size:14.500px}}
+#v{{position:relative;width:846px;height:560px;border-radius:26px;overflow:hidden;background:#1d7a63;color:#fff}}
 .q{{position:absolute;background:#fff;color:#1b1e55;font-weight:650;font-size:17.500px;line-height:1.25;padding:10px 16px 11px;border-radius:16px 16px 16px 3px;box-shadow:0 8px 16px -8px rgb(0 0 0/.45);white-space:nowrap}}
 .d{{position:absolute;left:440px;top:32px;width:376px}} h1{{font:800 38px/1.04 Bricolage;letter-spacing:-.015em;text-wrap:balance}} .d p{{margin-top:12px;font-size:17px;line-height:1.38;font-weight:500}}
 .r{{margin-top:17px;background:#ffd95a;color:#1b1e55;padding:13px 17px 14px;border-radius:16px 16px 3px 16px;font-size:17.500px;line-height:1.32;font-weight:650}} .r small{{display:block;margin-top:5px;font-size:13.500px;font-weight:600;opacity:.82}}
 .village{{position:absolute;left:0;bottom:0;width:846px;height:98px}} .village .sol,.village .trottoir{{fill:#ffd95a}} .loin{{display:none}} .c1{{fill:#2d8d74!important}}.c2{{fill:#3a9c82!important}}
 </style><div id="v">{village("jour")}{"".join(f'<div class="q" style="left:{x}px;top:{y - 12}px;transform:rotate({a}deg)">{E(t)}</div>' for t, x, y, a in Q)}
-<div class="d"><h1>Toutes ces questions, un seul assistant.</h1><p>L’assistant de mairie, pour les secrétaires générales et les DGS. Une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe.</p>
+<div class="d"><h1>Toutes ces questions, un seul assistant.</h1><p>L’assistant de mairie, pour les secrétaires générales et les DGS. Une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe.</p>{VEDETTE}
 <div class="r">{E("« Au plus tard le dimanche 10. En pratique, envoyez-la le vendredi 8. »")}<small>{E("Conseil le jeudi 14 : trois jours francs, article L. 2121-11 du CGCT")}</small></div></div></div>'''
 
 
@@ -64,13 +70,14 @@ def assistant_tel():
     """La même carte pour un téléphone : moins de questions, tout en plus gros. GitHub la réduit d'un quart."""
     Q = [('La convocation, je l’envoie quand ?', 0, -1.5), ('Un arrêté pour le marché de Noël ?', 14, 1), ('Un chien aboie toute la nuit…', 0, -1), ('Plus de place au cimetière.', 44, 1.5)]
     return f'''<style>{BASE}
+{CSS_VEDETTE}.v{{margin-top:22px;padding:11px 22px 12px 13px}}.v i{{width:87px;height:58px}}.v small{{font-size:18px}}.v b{{font-size:31px}}.v em{{font-size:19px}}
 #v{{position:relative;width:412px;border-radius:20px;overflow:hidden;background:#1d7a63;color:#fff;padding:26px 20px 104px}}
 h1{{font:800 38px/1.05 Bricolage;letter-spacing:-.015em}} .qs{{margin-top:20px}}
 .q{{width:max-content;max-width:100%;background:#fff;color:#1b1e55;font-weight:650;font-size:20px;line-height:1.25;padding:10px 15px 12px;border-radius:16px 16px 16px 3px;box-shadow:0 8px 16px -8px rgb(0 0 0/.45);margin-top:9px;white-space:nowrap}}
 p{{margin-top:22px;font-size:20.500px;line-height:1.36;font-weight:500}} .r{{margin-top:20px;background:#ffd95a;color:#1b1e55;padding:15px 17px 16px;border-radius:16px 16px 3px 16px;font-size:21px;line-height:1.3;font-weight:700;text-wrap:balance}} .r small{{display:block;margin-top:7px;font-size:18px;font-weight:600}}
 .village{{position:absolute;left:-190px;bottom:0;width:760px;height:88px}} .village .sol,.village .trottoir{{fill:#ffd95a}} .loin{{display:none}} .c1{{fill:#2d8d74!important}}.c2{{fill:#3a9c82!important}}
 </style><div id="v">{village("jour")}<h1>Toutes ces questions, un seul assistant.</h1><div class="qs">{"".join(f'<div class="q" style="margin-left:{x}px;transform:rotate({a}deg)">{E(t)}</div>' for t, x, a in Q)}</div>
-<p>Pour les secrétaires générales et les DGS. Une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe.</p>
+<p>Pour les secrétaires générales et les DGS. Une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe.</p>{VEDETTE}
 <div class="r">{E("« Au plus tard le dimanche 10. En pratique, envoyez-la le vendredi\u00a08. »").replace("envoyez-la", "<span style=white-space:nowrap>envoyez-la</span>")}<small>{E("Conseil le jeudi 14 : trois jours francs, article L. 2121-11 du CGCT")}</small></div></div>'''
 
 

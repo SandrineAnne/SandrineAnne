@@ -8,7 +8,9 @@
 
 ### Pour toutes les questions de la journée
 
-<a href="https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/"><picture><source media="(max-width: 600px)" srcset="images/carte-assistant-tel.webp"><img src="images/carte-assistant.webp" width="100%" alt="Toutes ces questions, un seul assistant : la convocation du conseil, un arrêté pour le marché de Noël, un chien qui aboie, un article pour le bulletin, des panneaux solaires, le cimetière. L'assistant de mairie, pour les secrétaires générales et les DGS : une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe."></picture></a>
+<a href="https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/"><picture><source media="(max-width: 600px)" srcset="images/carte-assistant-tel.webp"><img src="images/carte-assistant.webp" width="100%" alt="Toutes ces questions, un seul assistant : la convocation du conseil, un arrêté pour le marché de Noël, un chien qui aboie, un article pour le bulletin, des panneaux solaires, le cimetière. L'assistant de mairie, pour les secrétaires générales et les DGS : une IA qui connaît déjà la commune, donne le texte de loi et prépare le document. On relit, on signe. Guest star : Mistral Vibe, l'IA française."></picture></a>
+
+<img src="images/drapeau-francais.svg" height="14" alt="Drapeau français"> **Guest star : Mistral Vibe, l'IA française.** Le mode d'emploi peut servir avec d'autres, mais la vedette, c'est elle.
 
 **[Trouver sa commune](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/)** · [Voir le film, 3 min](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Équiper tout un territoire](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies/blob/main/POUR_UN_TERRITOIRE.md)
 
@@ -36,7 +38,7 @@
 
 | L'outil, et où il en est | Y aller |
 |---|---|
-| **L'assistant de mairie**<br>🟢 Utilisable · il se trompe parfois, on relit<br>💬 Avec une IA, Mistral Vibe | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Code](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies) |
+| **L'assistant de mairie**<br>🟢 Utilisable · il se trompe parfois, on relit<br>💬 Avec une IA, et en guest star <img src="images/drapeau-francais.svg" height="14" alt="Drapeau français"> Mistral Vibe | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) · [Code](https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies) |
 | **Achat juste**<br>🟢 Utilisable · à faire relire avant envoi<br>💻 100 % local, sans IA · 💬 IA en renfort | [Ouvrir](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [Film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) · [Télécharger](https://sandrineanne.github.io/#telecharger-achat-juste) · [Code](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles) |
 | **Cycle budgétaire**<br>🟢 Utilisable · le logiciel financier garde le dernier mot<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Film](https://sandrineanne.github.io/films/budget.html) · [Télécharger](https://sandrineanne.github.io/#telecharger-cycle-budgetaire) · [Code](https://github.com/SandrineAnne/cycle-budgetaire) |
 | **Planning 1607**<br>🔵 Prototype · cherche première équipe, bouée fournie<br>💻 100 % local, sans IA | [Ouvrir](https://sandrineanne.github.io/gerer-des-plannings-annualises/) · [Télécharger](https://sandrineanne.github.io/#telecharger-planning-1607) · [Code](https://github.com/SandrineAnne/gerer-des-plannings-annualises) |
