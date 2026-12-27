@@ -1,6 +1,19 @@
-<a href="https://sandrineanne.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banniere-sombre.webp"><img src="images/banniere-claire.webp" width="100%" alt="Des idées d'outils libres pour le service public. Budget, achats, diagnostic social, bases de données : un clic les ouvre dans le navigateur."></picture></a>
+<a href="https://sandrineanne.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banniere-sombre.webp"><img src="images/banniere-claire.webp" width="100%" alt="Le champ des possibles avec l'IA. Le service public reprend la main. Des outils libres et gratuits, nourris de données ouvertes."></picture></a>
 
 Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'IA, pour les communes, les intercommunalités et les départements.
+
+### Le service public sait faire. Avec l'IA et les données ouvertes, il peut à nouveau faire lui-même.
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Petite commune, grandes capacités</b><br>Taper le nom de sa commune : son diagnostic social est déjà là. Pour 34 857 communes, village ou grande ville.</td>
+<td width="50%" valign="top"><b>Les données sont à tout le monde. Autant s'en servir</b><br>Comptes des communes, chiffres de l'Insee, textes de loi : tout est public. Les outils les mettent à portée d'un clic, sources citées.</td>
+</tr>
+<tr>
+<td valign="top"><b>L'outil manque ? Un agent peut le fabriquer</b><br>En quelques heures avec l'IA, sans être informaticien. <a href="https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils">La méthode est ici</a>, entretien compris.</td>
+<td valign="top"><b>L'outil prépare. L'agent vérifie. L'élu décide</b><br>Un premier jet, des chiffres, des textes officiels. Le métier et la décision restent au service public.</td>
+</tr>
+</table>
 
 **[Voir tous les outils, un par un →](https://sandrineanne.github.io/)**
 
@@ -31,4 +44,4 @@ Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'I
 ### Un retour, et l'outil s'ajuste
 Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre. Une question, une erreur, une idée : ouvrir un ticket dans le dépôt de l'outil, sans jamais y joindre de vraies données.
 
-**Utilisable** veut dire que l'outil fonctionne et que ses limites sont écrites, pas qu'un juriste, un comptable public ou l'État l'a validé. Un robot vérifie chaque semaine que les outils sont encore à jour : [voir leur état](https://sandrineanne.github.io/fraicheur-des-outils/).
+**Utilisable** veut dire que l'outil fonctionne et que ses limites sont écrites, pas qu'un juriste, un comptable public ou l'État l'a validé. Un robot vérifie chaque jour que les outils sont encore à jour : [voir leur état](https://sandrineanne.github.io/fraicheur-des-outils/).
