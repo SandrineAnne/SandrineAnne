@@ -2,11 +2,15 @@
 
 Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'IA, pour les communes, les intercommunalités et les départements.
 
-### Expertise, compétences : les petites communes auront tout d'une grande.
+### Même métier de maire, mêmes capacités. C'est une question d'égalité.
+
+Budget, marchés, travaux, voirie : à 300 ou à 30 000 habitants, [la loi](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033035595) confie au maire les mêmes missions. L'un s'appuie sur des services entiers, l'autre parfois sur une seule personne au secrétariat. L'équité, c'est donner de l'appui là où il en manque.
+
+**Expertise, compétences : avec l'IA et les données ouvertes, les petites communes auront tout d'une grande.**
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Les capacités d'une grande collectivité</b><br>Budget, achats, droit, diagnostic social : de quoi analyser, vérifier et préparer un dossier, même sans service spécialisé. Le diagnostic social de 34 857 communes est déjà prêt.</td>
+<td width="50%" valign="top"><b>De l'expertise, même sans service spécialisé</b><br>Budget, achats, droit : de quoi analyser, vérifier et préparer. Le diagnostic social de 34 857 communes est déjà prêt.</td>
 <td width="50%" valign="top"><b>Les données sont à tous. Autant s'en servir</b><br>Comptes des communes, chiffres de l'Insee, textes de loi : tout est public. Les outils les mettent à portée d'un clic, sources citées.</td>
 </tr>
 <tr>
