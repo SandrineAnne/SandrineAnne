@@ -2,15 +2,15 @@
 
 Fonctionnaire depuis 30 ans, pas informaticienne. Ces outils sont faits avec l'IA, pour les communes, les intercommunalités et les départements.
 
-### Le service public sait faire. Avec l'IA et les données ouvertes, il peut à nouveau faire lui-même.
+### Expertise, compétences : les petites communes auront tout d'une grande.
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Petite commune, grandes capacités</b><br>Taper le nom de sa commune : son diagnostic social est déjà là. Pour 34 857 communes, village ou grande ville.</td>
-<td width="50%" valign="top"><b>Les données sont à tout le monde. Autant s'en servir</b><br>Comptes des communes, chiffres de l'Insee, textes de loi : tout est public. Les outils les mettent à portée d'un clic, sources citées.</td>
+<td width="50%" valign="top"><b>Les capacités d'une grande collectivité</b><br>Budget, achats, droit, diagnostic social : de quoi analyser, vérifier et préparer un dossier, même sans service spécialisé. Le diagnostic social de 34 857 communes est déjà prêt.</td>
+<td width="50%" valign="top"><b>Les données sont à tous. Autant s'en servir</b><br>Comptes des communes, chiffres de l'Insee, textes de loi : tout est public. Les outils les mettent à portée d'un clic, sources citées.</td>
 </tr>
 <tr>
-<td valign="top"><b>L'outil manque ? Un agent peut le fabriquer</b><br>En quelques heures avec l'IA, sans être informaticien. <a href="https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils">La méthode est ici</a>, entretien compris.</td>
+<td valign="top"><b>L'outil manque ? Un agent peut le fabriquer</b><br>Le service public retrouve la capacité de faire lui-même : quelques heures avec l'IA, sans être informaticien. <a href="https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils">La méthode est ici</a>, entretien compris.</td>
 <td valign="top"><b>L'outil prépare. L'agent vérifie. L'élu décide</b><br>Un premier jet, des chiffres, des textes officiels. Le métier et la décision restent au service public.</td>
 </tr>
 </table>
