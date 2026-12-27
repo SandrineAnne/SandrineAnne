@@ -28,7 +28,7 @@
 <a href="https://sandrineanne.github.io/boussole-de-territoire/"><img src="images/carte-boussole.webp" width="412" alt="« Et si on regardait tout le territoire ? » La Boussole de territoire. Les besoins en relief, et sur quoi s’appuyer à côté."></a>
 <a href="https://sandrineanne.github.io/vivre-dans-les-loges/"><img src="images/carte-vivre.webp" width="412" alt="« Une famille hésite à venir. » Vivre dans un territoire. Déjà dedans : loyers, écoles, trajets, et même les étoiles."></a>
 <a href="https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils"><img src="images/carte-fabriquer.webp" width="412" alt="« Et si on le fabriquait nous-mêmes ? » Fabriquer et maintenir ses outils. La méthode, du besoin à l’entretien."></a>
-<a href="https://github.com/SandrineAnne/SandrineAnne.github.io/issues"><img src="images/carte-le-prochain.webp" width="412" alt="« Il faudrait… » Le prochain outil. Un besoin ? Le dire ici, ça pédale déjà."></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=manque"><img src="images/carte-le-prochain.webp" width="412" alt="« Il faudrait… » Le prochain outil. Un besoin ? Le dire ici, ça pédale déjà."></a>
 </p>
 
 **[Tous les outils, un par un, au fil d'une journée →](https://sandrineanne.github.io/)**
@@ -76,6 +76,6 @@
 **L'outil prépare. L'agent vérifie. L'élu décide.**
 
 ### Un besoin, un défaut, une idée ?
-[Dites-le ici](https://github.com/SandrineAnne/SandrineAnne.github.io/issues) (compte GitHub gratuit nécessaire), j'ai sans doute déjà commencé. Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis à attendre. Et jamais de vraies données dans un message, s'il vous plaît.
+[Dites-le sur une carte postale](https://sandrineanne.github.io/ecrire/?outil=manque), sans compte : j'ai sans doute déjà commencé. Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis à attendre. Et jamais de vraies données dans un message, s'il vous plaît.
 
 <sub>La rue dessinée montre sept vraies mairies du Loiret, sans lien avec les outils : [lesquelles, auteurs des photos et licences](https://github.com/SandrineAnne/SandrineAnne.github.io/blob/main/images/MAIRIES.md). Les images se refont avec les programmes du dossier [`visuels`](visuels).</sub>
